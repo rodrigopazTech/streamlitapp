@@ -1,0 +1,8 @@
+streamlit #paginas web 
+psycopg2-binary # manejar una base de datos postgresql , conectarnos 
+sqlalchemy #Consultar SQL 
+pandas # Manejar Data Frame 
+matplotlib # Crear Graficos 
+openpyxl #Leer archivos XSLX Excell
+
+
